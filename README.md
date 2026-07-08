@@ -1,4 +1,4 @@
-# Config IP address static using  Netplan
+# Config IP address static using  Netplan Ubuntu 20.04
 
 **Step 1: Check Netword Name**
 
